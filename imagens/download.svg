@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <g fill="none" stroke="#E8E1C9" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Cabeça + orelhas -->
+    <path d="M180 150 
+             C200 100, 240 90, 256 120 
+             C272 90, 312 100, 332 150"></path>
+
+    <!-- Contorno rosto -->
+    <path d="M200 150 
+             C200 200, 220 240, 256 260 
+             C292 240, 312 200, 312 150"></path>
+
+    <!-- Olhos -->
+    <circle cx="230" cy="180" r="8" fill="#E8E1C9"></circle>
+    <circle cx="282" cy="180" r="8" fill="#E8E1C9"></circle>
+
+    <!-- Bico -->
+    <path d="M248 200 L256 215 L264 200"></path>
+
+    <!-- Corpo central -->
+    <path d="M220 260 
+             C220 320, 240 360, 256 380 
+             C272 360, 292 320, 292 260"></path>
+
+    <!-- Linhas internas -->
+    <path d="M240 270 C240 320, 248 350, 256 365"></path>
+    <path d="M272 270 C272 320, 264 350, 256 365"></path>
+
+    <!-- Asa esquerda -->
+    <path d="M200 260 
+             C170 300, 180 340, 220 380"></path>
+
+    <!-- Asa direita -->
+    <path d="M312 260 
+             C342 300, 332 340, 292 380"></path>
+
+    <!-- Base -->
+    <path d="M200 400 
+             C240 420, 272 420, 312 400"></path>
+
+    <!-- Pé -->
+    <path d="M256 380 L256 420"></path>
+    <path d="M240 420 L256 440 L272 420"></path>
+
+  </g>
+</svg>
